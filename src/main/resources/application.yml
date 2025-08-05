@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: libraryapi
+  datasource:
+    url: jdbc:postgresql://localhost:5432/library
+    username: postgres
+    password: postgres
+    # Classe Java que conecta sua aplicação ao banco PostgreSQL via JDBC #
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    # Ver o SQL criado diretamente no console #
+    show-sql: true
+    hibernate:
+      # Cria o banco e quando a aplicação for derrubada os dados continuam lá #
+      ddl-auto: update
